@@ -1,4 +1,12 @@
-# Installation
+# Setup OpenShift
+
+TODO
+
+# Setup Atlassian Stack
+
+TODO
+
+# Setup ODS
 
 ## Create the configuration
 
